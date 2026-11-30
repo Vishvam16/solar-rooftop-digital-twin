@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+
+# Python cache
+Backend/.cache/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Project reference files
+/Solar_Rooftop_Digital_Twin_Clean_Master.2mdl
+/Solar_Rooftop_Digital_Twin_Clean_Master.mdl
+/StockFlowModelEqns.pdf
+/_lsapps_loksabhaquestions_annex_188_AU2806_bFn9By.pdf
